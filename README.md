@@ -37,3 +37,9 @@ Aditya R.
 ### Game Over Screen
 ![Game Over](screenshots/game-over.png)
 
+## 📥 Download
+
+[⬇️ Download Snake Pro v1.0.0](https://github.com/aditya-r-cmd/Snake-Pro/releases/download/v1.0.0/Snake.Pro.exe)
+
+No Python installation required to run the executable.
+
