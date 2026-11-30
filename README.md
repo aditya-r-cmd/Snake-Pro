@@ -28,3 +28,12 @@ A classic Snake Game built using Python and Pygame.
 
 ## Developer
 Aditya R.
+
+## Gameplay Preview
+
+### Snake Gameplay
+![Snake Gameplay](screenshots/gameplay.png)
+
+### Game Over Screen
+![Game Over](screenshots/game-over.png)
+
